@@ -1,0 +1,17 @@
+{
+  "image": "ghcr.io/shikanime/shikanime/catbox:v0.17.1-572-g119f73a",
+  "runArgs": [
+    "--interactive",
+    "--tty",
+    "--tmpfs",
+    "/run",
+    "--tmpfs",
+    "/tmp"
+  ],
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "latest",
+      "moby": true
+    }
+  }
+}
